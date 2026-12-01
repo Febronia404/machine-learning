@@ -1,0 +1,16 @@
+# the dataset is too large for GitHub
+data/*.csv
+
+# the trained model — rebuild it by running the notebook
+model.pkl
+features.pkl
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# system
+.DS_Store
